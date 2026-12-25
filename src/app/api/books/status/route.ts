@@ -1,0 +1,2 @@
+import { NextResponse } from "next/server";import {createClient} from "@/lib/supabase/server";
+export async function POST(req:Request){const s=await createClient();const {data:{user}}=await s.auth.getUser();if(!user)return NextResponse.redirect(new URL("/login",req.url));const f=await req.formData();await s.from("books").update({status:String(f.get("status"))}).eq("id",String(f.get("id"))).eq("seller_id",user.id);return NextResponse.redirect(new URL("/dashboard",req.url));}

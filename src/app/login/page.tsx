@@ -1,0 +1,2 @@
+import AuthForm from "@/components/AuthForm";
+export default function Login(){return <main className="container max-w-lg py-16"><div className="card p-8"><h1 className="text-3xl font-black">Welcome back</h1><p className="mt-2 text-[#738078]">Sign in or create your seller account.</p><AuthForm/></div></main>}

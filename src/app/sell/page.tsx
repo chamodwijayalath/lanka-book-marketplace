@@ -1,0 +1,2 @@
+import BookForm from "@/components/BookForm";
+export default function Sell(){return <main className="container max-w-2xl py-12"><h1 className="text-3xl font-black">List a book</h1><p className="mt-2 text-[#738078]">Share a book with its next reader.</p><div className="card mt-7 p-6"><BookForm/></div></main>}

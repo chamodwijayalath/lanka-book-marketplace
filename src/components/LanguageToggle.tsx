@@ -1,0 +1,3 @@
+"use client";
+import {useEffect,useState} from "react";import type {Language} from "@/lib/i18n";
+export default function LanguageToggle(){const [lang,setLang]=useState<Language>("en");useEffect(()=>{const v=localStorage.getItem("pp-language");if(v==="si")setLang("si")},[]);function toggle(){const next=lang==="en"?"si":"en";setLang(next);localStorage.setItem("pp-language",next)}return <button onClick={toggle} className="rounded-full border px-3 py-2 text-xs font-bold">{lang==="en"?"සිංහල":"English"}</button>}

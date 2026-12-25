@@ -1,0 +1,2 @@
+export const dictionaries={en:{home:"Home",books:"Books",sell:"Sell a book",dashboard:"Dashboard",search:"Search books",empty:"No books found"},si:{home:"මුල් පිටුව",books:"පොත්",sell:"පොතක් විකුණන්න",dashboard:"පාලක පුවරුව",search:"පොත් සොයන්න",empty:"පොත් හමු නොවීය"}} as const;
+export type Language=keyof typeof dictionaries;
